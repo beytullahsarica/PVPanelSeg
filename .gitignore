@@ -1,0 +1,4 @@
+__pycache__/
+datasets_raw/
+weights/
+results/
